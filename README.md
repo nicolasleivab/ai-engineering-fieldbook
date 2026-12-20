@@ -39,6 +39,6 @@ The goal is not to collect every new framework. It is to understand stable conce
 
 Catch-up phase complete. Current phase: **steady-state frontier review and targeted experiments**.
 
-Latest update: [2026-12-13](./weekly/2026-12-13.md).
+Latest update: [2026-12-20](./weekly/2026-12-20.md).
 
 This is a personal engineering fieldbook maintained in public. It is intentionally opinionated and will change as evidence and production experience accumulate.
